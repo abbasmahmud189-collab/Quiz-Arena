@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10101c">
+<title>Quiz Arena — Play. Think. Win.</title>
+<style>
+:root{--bg:#080b16;--panel:#10172a;--panel2:#151e35;--text:#f5f7ff;--muted:#9ba8c7;--purple:#8b5cf6;--cyan:#38d9ff;--line:#263452;--gold:#ffd166}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 3%,#34216b66 0,transparent 34%),radial-gradient(ellipse at 8% 34%,#073c5960 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}button{font:inherit;cursor:pointer}.wrap{max-width:1180px;margin:auto;padding:24px 28px}.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0 26px;border-bottom:1px solid #ffffff10}.brand{font-size:24px;font-weight:950;letter-spacing:1.2px}.brand span{color:var(--cyan)}.brand:before{content:'✦';color:var(--purple);margin-inline-end:9px}.navright{display:flex;align-items:center;gap:10px}.lang,.login{border:1px solid var(--line);background:#111a2e;color:var(--text);border-radius:12px;padding:10px 15px}.login{background:#f5f7ff;color:#101426;border:0;font-weight:800}.hero{display:grid;grid-template-columns:1.08fr .92fr;gap:30px;align-items:center;padding:54px 0 42px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#74e5ff;font-weight:850;font-size:12px;letter-spacing:2.4px;background:#12364b80;border:1px solid #22617a;padding:9px 13px;border-radius:99px}.eyebrow:before{content:'●';font-size:9px;color:#42e6b5}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-2px;margin:19px 0 15px;font-weight:950}.hero h1 em{font-style:normal;background:linear-gradient(95deg,#a78bfa,#45d9ff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:17px;line-height:1.8;max-width:560px}.primary{background:linear-gradient(110deg,#8055ef,#367eea);border:1px solid #a18aff66;color:white;padding:14px 22px;border-radius:14px;font-weight:850;box-shadow:0 12px 38px #6845d455;transition:.2s}.primary:hover{transform:translateY(-2px);box-shadow:0 16px 42px #6845d477}.heroart{min-height:330px;border:1px solid #6b63b45c;border-radius:30px;background:radial-gradient(circle at 50% 48%,#40328c 0,#171e3c 43%,#10172a 75%);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:inset 0 0 70px #8b5cf622,0 24px 70px #0005}.heroart:before,.heroart:after{content:'';position:absolute;border:1px solid #8c7dfb55;border-radius:50%;width:260px;height:260px;transform:rotate(-25deg) scaleX(1.4)}.heroart:after{width:320px;height:320px;border-color:#38d9ff35;transform:rotate(45deg) scaleX(1.3)}.orb{z-index:1;width:174px;height:174px;border-radius:50%;background:radial-gradient(circle at 32% 25%,#d6fbff,#a78bfa 35%,#6650d5 65%,#252d68 80%);box-shadow:0 0 85px #8b5cf6aa,inset -12px -16px 25px #17143d;display:grid;place-items:center;font-size:78px;font-weight:950;color:#fff;text-shadow:0 5px 25px #22134d}.float{position:absolute;z-index:2;background:#111a30eF;border:1px solid #6375a5;padding:12px 15px;border-radius:14px;font-weight:800;box-shadow:0 12px 30px #0006}.f1{top:27px;left:24px;color:#ffe08a}.f2{bottom:28px;right:24px;color:#8ceaff}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:22px 0 17px}.sectionhead h2{margin:0;font-size:25px;letter-spacing:-.5px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.cat{background:linear-gradient(145deg,#17223b,#101729);border:1px solid var(--line);border-radius:19px;padding:20px;text-align:start;color:var(--text);min-height:145px;transition:.22s;position:relative;overflow:hidden}.cat:after{content:'';position:absolute;width:110px;height:110px;border-radius:50%;background:#8b5cf615;right:-35px;bottom:-55px}.cat:hover{transform:translateY(-4px);border-color:#8b78f5;box-shadow:0 14px 35px #0004}.emoji{font-size:29px;display:inline-grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#26365a}.cat strong{display:block;font-size:17px;margin:12px 0 5px}.cat small{color:var(--muted)}.lower{display:grid;grid-template-columns:1.15fr .85fr;gap:16px;margin:26px 0}.panel{background:linear-gradient(145deg,#141e34,#0f1729);border:1px solid var(--line);border-radius:21px;padding:20px}.panelhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.panelhead h3{margin:0;font-size:18px}.live{font-size:11px;color:#62e9bd;background:#12372f;border:1px solid #1d624e;padding:6px 9px;border-radius:30px;font-weight:800}.challenge{display:flex;align-items:center;gap:16px;background:linear-gradient(110deg,#29245a,#182b4a);border:1px solid #4e4b8a;border-radius:16px;padding:17px}.trophy{font-size:36px}.challenge b{display:block;margin-bottom:5px}.challenge p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}.challenge .primary{margin-inline-start:auto;white-space:nowrap;padding:11px 14px}.rank{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid #ffffff0d}.rank:last-child{border:0}.medal{width:29px;text-align:center;font-weight:900;color:var(--gold)}.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#29375a;font-weight:900}.rankname{flex:1;font-weight:700}.rankpoints{color:#8deaff;font-weight:850;font-size:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:25px 0}.stat{background:#111a2d;border:1px solid var(--line);padding:17px 19px;border-radius:17px}.stat b{display:block;font-size:25px}.stat span{color:var(--muted);font-size:13px}.footer{border-top:1px solid var(--line);margin-top:38px;padding:23px 0;color:var(--muted);font-size:13px;line-height:1.8}.modal{position:fixed;inset:0;background:#050711eF;display:none;place-items:center;padding:18px;z-index:5;backdrop-filter:blur(9px)}.modal.show{display:grid}.quizbox{width:min(600px,100%);background:#121b30;border:1px solid #52618a;border-radius:23px;padding:23px;box-shadow:0 25px 90px #000b}.quiztop{display:flex;justify-content:space-between;color:var(--muted);font-size:14px}.bar{height:7px;background:#293650;border-radius:20px;margin:15px 0 22px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--purple),var(--cyan));width:0}.question{font-size:23px;font-weight:850;line-height:1.45;margin:20px 0}.answers{display:grid;gap:10px}.answer{background:#1b2943;color:var(--text);border:1px solid #354767;padding:14px 15px;border-radius:13px;text-align:start}.answer:hover{border-color:var(--cyan);background:#213553}.answer.correct{background:#12382f;border-color:#22c55e}.answer.wrong{background:#3a1d2a;border-color:#fb7185}.quizactions{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:10px}.secondary{background:transparent;border:1px solid var(--line);color:var(--text);padding:11px 16px;border-radius:12px}.result{text-align:center;padding:20px}.result .big{font-size:52px}
+@media(max-width:760px){.wrap{padding:16px}.hero{grid-template-columns:1fr;padding:34px 0 28px;gap:22px}.heroart{min-height:250px}.grid{grid-template-columns:repeat(2,1fr)}.lower{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:13px}.stat b{font-size:21px}.hero h1{letter-spacing:-1px}}
+@media(max-width:440px){.grid{grid-template-columns:1fr}.login{display:none}.hero h1{font-size:43px}.sectionhead{align-items:start;flex-direction:column}.challenge{flex-wrap:wrap}.challenge .primary{margin-inline-start:0;width:100%}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <div class="brand">QUIZ <span>ARENA</span></div>
+  <div class="navright"><button class="lang" id="langBtn">العربية</button><button class="login" id="loginBtn">Sign in</button></div>
+</header>
+<main>
+<section class="hero">
+ <div>
+  <div class="eyebrow" data-en="THE WORLDWIDE QUIZ BATTLE" data-ar="ساحة التحدي المعرفي العالمية">THE WORLDWIDE QUIZ BATTLE</div>
+  <h1 data-en="Play. Think.<br><em>Win the Arena.</em>" data-ar="العب. فكّر.<br><em>انتصر في الساحة.</em>">Play. Think.<br><em>Win the Arena.</em></h1>
+  <p data-en="Challenge your knowledge, climb the leaderboard, and prove you're the sharpest mind in the arena." data-ar="اختبر معلوماتك، وتحدى اللاعبين، واثبت إنك صاحب أقوى عقل في ساحة الاختبارات.">Challenge your knowledge, climb the leaderboard, and prove you're the sharpest mind in the arena.</p>
+  <button class="primary" id="startBtn" data-en="Start a quick quiz →" data-ar="ابدأ اختبار سريع ←">Start a quick quiz →</button>
+ </div>
+ <div class="heroart"><div class="float f1">⚡ + points</div><div class="orb">?</div><div class="float f2">🏆 ARENA</div></div>
+</section>
+<section>
+ <div class="sectionhead"><h2 data-en="Choose your arena" data-ar="اختر ساحة الاختبار">Choose your arena</h2><span class="muted" data-en="Pick a topic to begin" data-ar="اختر مجالاً للبدء">Pick a topic to begin</span></div>
+ <div class="grid" id="categories">
+  <button class="cat" data-cat="General"><span class="emoji">🌍</span><strong data-en="General Knowledge" data-ar="معلومات عامة">General Knowledge</strong><small data-en="The world around you" data-ar="معلومات متنوعة عن العالم">The world around you</small></button>
+  <button class="cat" data-cat="Science"><span class="emoji">🧪</span><strong data-en="Science" data-ar="العلوم">Science</strong><small data-en="Discover how things work" data-ar="اكتشف كيف يعمل العالم">Discover how things work</small></button>
+  <button class="cat" data-cat="History"><span class="emoji">🏛️</span><strong data-en="History" data-ar="التاريخ">History</strong><small data-en="Events that shaped us" data-ar="أحداث صنعت التاريخ">Events that shaped us</small></button>
+  <button class="cat" data-cat="Sports"><span class="emoji">⚽</span><strong data-en="Sports" data-ar="الرياضة">Sports</strong><small data-en="Test your sports knowledge" data-ar="اختبر معلوماتك الرياضية">Test your sports knowledge</small></button>
+  <button class="cat" data-cat="Technology"><span class="emoji">💻</span><strong data-en="Technology" data-ar="التكنولوجيا">Technology</strong><small data-en="From code to innovation" data-ar="من البرمجة إلى الابتكار">From code to innovation</small></button>
+  <button class="cat" data-cat="Geography"><span class="emoji">🧭</span><strong data-en="Geography" data-ar="الجغرافيا">Geography</strong><small data-en="Countries, cities and nature" data-ar="دول ومدن وطبيعة">Countries, cities and nature</small></button>
+ </div>
+</section>
+<section class="lower">
+ <div class="panel"><div class="panelhead"><h3 data-en="Featured challenge" data-ar="تحدي اليوم">Featured challenge</h3><span class="live" data-en="● LIVE EVENT" data-ar="● تحدي مباشر">● LIVE EVENT</span></div><div class="challenge"><div class="trophy">🏆</div><div><b data-en="Daily Brain Battle" data-ar="تحدي العقول اليومي">Daily Brain Battle</b><p data-en="5 questions · 500 possible points · Can you reach the top?" data-ar="5 أسئلة · 500 نقطة محتملة · هل تستطيع الوصول للقمة؟">5 questions · 500 possible points · Can you reach the top?</p></div><button class="primary" id="dailyBtn" data-en="Play now →" data-ar="العب الآن ←">Play now →</button></div></div>
+ <div class="panel"><div class="panelhead"><h3 data-en="Top players" data-ar="أفضل اللاعبين">Top players</h3><span class="muted" style="font-size:12px" data-en="Demo leaderboard" data-ar="لوحة تجريبية">Demo leaderboard</span></div>
+ <div class="rank"><span class="medal">01</span><span class="avatar">A</span><span class="rankname">Alex</span><span class="rankpoints">2,450 pts</span></div>
+ <div class="rank"><span class="medal">02</span><span class="avatar">S</span><span class="rankname">Sara</span><span class="rankpoints">2,180 pts</span></div>
+ <div class="rank"><span class="medal">03</span><span class="avatar">M</span><span class="rankname">Mike</span><span class="rankpoints">1,960 pts</span></div>
+ </div>
+</section>
+<div class="stats">
+ <div class="stat"><b>6</b><span data-en="Quiz categories" data-ar="مجالات للاختبار">Quiz categories</span></div>
+ <div class="stat"><b>10</b><span data-en="Questions per round" data-ar="أسئلة في كل جولة">Questions per round</span></div>
+ <div class="stat"><b>∞</b><span data-en="New challenges" data-ar="تحديات متجددة">New challenges</span></div>
+</div>
+</main>
+<footer class="footer">QUIZ ARENA © 2026 · <span data-en="A smarter way to play." data-ar="طريقة أذكى للعب.">A smarter way to play.</span><br><br><span data-en="Demo version: scores are stored on this device only. Accounts and global leaderboard will be connected next." data-ar="نسخة تجريبية: النقاط محفوظة على هذا الجهاز فقط. سنربط الحسابات ولوحة المتصدرين العالمية في الخطوة التالية.">Demo version: scores are stored on this device only. Accounts and global leaderboard will be connected next.</span></footer>
+</div>
+<div class="modal" id="modal"><div class="quizbox" id="quizbox"></div></div>
+<script>
+const bank={
+ General:[
+ ["Which is the largest ocean on Earth?",["Atlantic","Indian","Pacific","Arctic"],2,"ما أكبر محيط على الأرض؟",["الأطلسي","الهندي","الهادئ","المتجمد الشمالي"]],
+ ["What is the capital of Japan?",["Seoul","Tokyo","Beijing","Bangkok"],1,"ما عاصمة اليابان؟",["سيول","طوكيو","بكين","بانكوك"]],
+ ["How many sides does a hexagon have?",["Five","Six","Seven","Eight"],1,"كم ضلعاً للشكل السداسي؟",["خمسة","ستة","سبعة","ثمانية"]]],
+ Science:[
+ ["What is the chemical symbol for water?",["CO₂","H₂O","O₂","NaCl"],1,"ما الرمز الكيميائي للماء؟",["CO₂","H₂O","O₂","NaCl"]],
+ ["Which planet is known as the Red Planet?",["Venus","Jupiter","Mars","Mercury"],2,"أي كوكب يُعرف بالكوكب الأحمر؟",["الزهرة","المشتري","المريخ","عطارد"]],
+ ["What force pulls objects toward Earth?",["Magnetism","Gravity","Friction","Electricity"],1,"ما القوة التي تجذب الأجسام نحو الأرض؟",["المغناطيسية","الجاذبية","الاحتكاك","الكهرباء"]]],
+ History:[
+ ["The ancient pyramids of Giza are in which country?",["Mexico","Egypt","Greece","India"],1,"في أي دولة توجد أهرامات الجيزة؟",["المكسيك","مصر","اليونان","الهند"]],
+ ["The Renaissance began in which country?",["France","Italy","Spain","Germany"],1,"في أي دولة بدأت النهضة الأوروبية؟",["فرنسا","إيطاليا","إسبانيا","ألمانيا"]]],
+ Sports:[
+ ["How many players does a football team have on the field?",["9","10","11","12"],2,"كم عدد لاعبي فريق كرة القدم داخل الملعب؟",["9","10","11","12"]],
+ ["The Olympic Games are usually held every how many years?",["2","3","4","5"],2,"كل كم سنة تُقام الألعاب الأولمبية عادة؟",["سنتين","3 سنوات","4 سنوات","5 سنوات"]]],
+ Technology:[
+ ["What does CPU stand for?",["Central Processing Unit","Computer Personal Unit","Core Program Utility","Central Power User"],0,"إلى ماذا يشير اختصار CPU؟",["وحدة المعالجة المركزية","وحدة الكمبيوتر الشخصية","أداة البرنامج الأساسية","مستخدم الطاقة المركزي"]],
+ ["Which language is primarily used to style web pages?",["HTML","CSS","SQL","Python"],1,"أي لغة تُستخدم أساساً لتنسيق صفحات الويب؟",["HTML","CSS","SQL","Python"]]],
+ Geography:[
+ ["Which is the largest continent?",["Africa","Asia","Europe","South America"],1,"ما أكبر قارة؟",["أفريقيا","آسيا","أوروبا","أمريكا الجنوبية"]],
+ ["Which river flows through Egypt?",["Amazon","Danube","Nile","Thames"],2,"أي نهر يمر عبر مصر؟",["الأمازون","الدانوب","النيل","التايمز"]]]
+]};
+let lang='en',questions=[],idx=0,score=0,locked=false,chosen='General';
+const $=id=>document.getElementById(id);
+function t(en,ar){return lang==='en'?en:ar}
+function start(cat){chosen=cat;questions=[...bank[cat],...bank.General].slice(0,5);idx=0;score=0;showQuestion();$('modal').classList.add('show')}
+function showQuestion(){locked=false;let q=questions[idx];$('quizbox').innerHTML=`<div class="quiztop"><span>${t('QUESTION','السؤال')} ${idx+1}/${questions.length}</span><span>⭐ ${score} ${t('pts','نقطة')}</span></div><div class="bar"><i style="width:${idx/questions.length*100}%"></i></div><div class="question">${lang==='en'?q[0]:q[3]}</div><div class="answers">${(lang==='en'?q[1]:q[4]).map((a,i)=>`<button class="answer" data-i="${i}">${String.fromCharCode(65+i)}. ${a}</button>`).join('')}</div><div class="quizactions"><button class="secondary" id="quit">${t('Exit','خروج')}</button><span class="muted">${t('Correct answer = 100 pts','الإجابة الصحيحة = 100 نقطة')}</span></div>`;document.querySelectorAll('.answer').forEach(b=>b.onclick=()=>answer(+b.dataset.i));$('quit').onclick=closeQuiz}
+function answer(i){if(locked)return;locked=true;let q=questions[idx],correct=q[2];document.querySelectorAll('.answer').forEach((b,n)=>{if(n===correct)b.classList.add('correct');if(n===i&&i!==correct)b.classList.add('wrong')});if(i===correct)score+=100;setTimeout(()=>{idx++;if(idx<questions.length)showQuestion();else finish()},850)}
+function finish(){const best=Number(localStorage.getItem('qa_best')||0);if(score>best)localStorage.setItem('qa_best',score);$('quizbox').innerHTML=`<div class="result"><div class="big">🏆</div><h2>${t('Arena complete!','انتهت الجولة!')}</h2><div style="font-size:36px;font-weight:900">${score} ${t('points','نقطة')}</div><p class="muted">${t('Your best score on this device: ','أفضل نتيجة على هذا الجهاز: ')}${Math.max(best,score)}</p><button class="primary" id="again">${t('Play again','العب مرة أخرى')}</button> <button class="secondary" id="done">${t('Close','إغلاق')}</button></div>`;$('again').onclick=()=>start(chosen);$('done').onclick=closeQuiz}
+function closeQuiz(){$('modal').classList.remove('show')}
+$('startBtn').onclick=()=>start('General');$('dailyBtn').onclick=()=>start('General');document.querySelectorAll('.cat').forEach(b=>b.onclick=()=>start(b.dataset.cat));$('loginBtn').onclick=()=>alert(t('Account sign-in will be enabled after the Supabase connection step.','تسجيل الحسابات سيتم تفعيله بعد ربط Supabase في الخطوة القادمة.'));$('langBtn').onclick=()=>{lang=lang==='en'?'ar':'en';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-en]').forEach(el=>el.innerHTML=el.dataset[lang]);$('langBtn').textContent=t('العربية','English');$('loginBtn').textContent=t('Sign in','تسجيل الدخول');$('startBtn').textContent=t('Start a quick quiz →','ابدأ اختبار سريع ←');};
+</script>
+</body>
+</html>
